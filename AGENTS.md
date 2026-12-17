@@ -236,7 +236,6 @@ The `Risk label` workflow puts exactly one label on every PR from the files it c
 Rules for every PR:
 
 - **Codex is the single AI reviewer.** Do not run agent cross-reviews, reviewer agents, "second opinion" sessions or self-review rounds.
-- **CodeRabbit is advisory only.** You may read its comments and fix real bugs it finds in the same single fix round. It never blocks a merge and never triggers an extra round. Ignore its nits and style suggestions. It is not a required check. (`/workspace/automerge.sh` resolves CodeRabbit threads automatically before merging; if merging via a strict local script, reply "Advisory — ignored/deferred" and resolve them first.)
 - **Branches do not need to be up to date with the base.** Strict up-to-date is off, so do not run update-branch just to refresh a green PR. A merge commit of the base branch does not need a new Codex review; the merge script accepts the review on the last non-merge commit.
 
 ## Before you open a PR
